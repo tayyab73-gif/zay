@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Zay Shop</title>
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Utility Bar -->
+    <nav class="top-nav">
+        <div class="container d-flex justify-between align-center">
+            <div class="contact-info">
+                <i class="fa fa-envelope text-white"></i> <a href="mailto:info@company.com">info@company.com</a>
+                <i class="fa fa-phone text-white ml-3"></i> <a href="tel:010-020-0340">010-020-0340</a>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f text-white"></i></a>
+                <a href="#"><i class="fab fa-instagram text-white"></i></a>
+                <a href="#"><i class="fab fa-twitter text-white"></i></a>
+                <a href="#"><i class="fab fa-linkedin text-white"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Navigation Bar -->
+    <header class="main-header">
+        <div class="container d-flex justify-between align-center">
+            <a class="navbar-brand text-success" href="index.html">Zay</a>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fa fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="#">Shop</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <div class="header-icons d-flex">
+                <a href="#" class="icon-link"><i class="fa fa-fw fa-search text-dark"></i></a>
+                <a href="#" class="icon-link cart-icon">
+                    <i class="fa fa-fw fa-cart-arrow-down text-dark"></i>
+                    <span class="badge">7</span>
+                </a>
+                <a href="#" class="icon-link user-icon">
+                    <i class="fa fa-fw fa-user text-dark"></i>
+                    <span class="badge">+99</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Hero Section -->
+    <section class="bg-success text-white section-padding page-banner">
+        <div class="container d-flex align-center flex-wrap">
+            <div class="banner-text">
+                <h1 class="font-weight-light">About Us</h1>
+                <p class="mt-3 text-light-gray">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                </p>
+            </div>
+            <div class="banner-img text-center">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500&auto=format&fit=crop&q=60" alt="About Us Vector Illustration" class="img-fluid">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding">
+        <div class="container text-center">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Discover how we craft experiences that keep our customers coming back time and time again.</p>
+            
+            <div class="grid grid-4 mt-5">
+                <!-- Service 1 -->
+                <div class="service-card shadow-sm">
+                    <div class="service-icon text-success">
+                        <i class="fa fa-truck"></i>
+                    </div>
+                    <h4 class="mt-3 font-weight-medium">Delivery Services</h4>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card shadow-sm">
+                    <div class="service-icon text-success">
+                        <i class="far fa-handshake"></i>
+                    </div>
+                    <h4 class="mt-3 font-weight-medium">Shipping & Return</h4>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card shadow-sm">
+                    <div class="service-icon text-success">
+                        <i class="fa fa-percent"></i>
+                    </div>
+                    <h4 class="mt-3 font-weight-medium">Promotion</h4>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card shadow-sm">
+                    <div class="service-icon text-success">
+                        <i class="fa fa-user"></i>
+                    </div>
+                    <h4 class="mt-3 font-weight-medium">24 Hours Service</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Carousel Section Layout -->
+    <section class="brands section-padding bg-light">
+        <div class="container text-center">
+            <h2 class="section-title">Our Brands</h2>
+            <p class="section-subtitle">We collaborate with globally recognized brands to bring you premium quality goods.</p>
+            
+            <div class="grid grid-4 mt-5 align-center opacity-50">
+                <div class="brand-item"><i class="fab fa-apple fa-3x"></i></div>
+                <div class="brand-item"><i class="fab fa-microsoft fa-3x"></i></div>
+                <div class="brand-item"><i class="fab fa-google fa-3x"></i></div>
+                <div class="brand-item"><i class="fab fa-amazon fa-3x"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container grid grid-3">
+            <div class="footer-col">
+                <h2 class="text-success border-bottom-green pb-3 font-weight-bold">Zay Shop</h2>
+                <ul class="footer-list mt-3">
+                    <li><i class="fa fa-map-marker-alt"></i> 123 Consectetur Ameth 10520</li>
+                    <li><i class="fa fa-phone"></i> <a href="tel:010-020-0340">010-020-0340</a></li>
+                    <li><i class="fa fa-envelope"></i> <a href="mailto:info@company.com">info@company.com</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="text-white border-bottom-green pb-3">Products</h4>
+                <ul class="footer-list mt-3">
+                    <li><a href="#">Luxury</a></li>
+                    <li><a href="#">Sport Wear</a></li>
+                    <li><a href="#">Men's Shoes</a></li>
+                    <li><a href="#">Women's Shoes</a></li>
+                    <li><a href="#">Popular Dress</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="text-white border-bottom-green pb-3">Further Info</h4>
+                <ul class="footer-list mt-3">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#">Shop Locations</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container d-flex justify-between align-center flex-wrap">
+                <p class="text-muted">&copy; 2026 Zay Shop | Designed by TemplateMo Mockup</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

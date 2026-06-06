@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Products - Zay Shop</title>
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght=100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Utility Bar -->
+    <nav class="top-nav">
+        <div class="container d-flex justify-between align-center">
+            <div class="contact-info">
+                <i class="fa fa-envelope text-white"></i> <a href="mailto:info@company.com">info@company.com</a>
+                <i class="fa fa-phone text-white ml-3"></i> <a href="tel:010-020-0340">010-020-0340</a>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f text-white"></i></a>
+                <a href="#"><i class="fab fa-instagram text-white"></i></a>
+                <a href="#"><i class="fab fa-twitter text-white"></i></a>
+                <a href="#"><i class="fab fa-linkedin text-white"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Navigation Bar -->
+    <header class="main-header">
+        <div class="container d-flex justify-between align-center">
+            <a class="navbar-brand text-success" href="index.html">Zay</a>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fa fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <div class="header-icons d-flex">
+                <a href="#" class="icon-link"><i class="fa fa-fw fa-search text-dark"></i></a>
+                <a href="#" class="icon-link cart-icon">
+                    <i class="fa fa-fw fa-cart-arrow-down text-dark"></i>
+                    <span class="badge">7</span>
+                </a>
+                <a href="#" class="icon-link user-icon">
+                    <i class="fa fa-fw fa-user text-dark"></i>
+                    <span class="badge">+99</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Shop Content Container Section -->
+    <section class="shop-container section-padding">
+        <div class="container d-flex flex-wrap">
+            
+            <!-- Sidebar Sidebar Navigation Filters -->
+            <aside class="shop-sidebar">
+                <h2 class="h3 pb-3">Categories</h2>
+                <ul class="sidebar-menu">
+                    <li class="menu-item active">
+                        <a href="#" class="d-flex justify-between">Gender <i class="fa fa-chevron-down"></i></a>
+                        <ul class="submenu">
+                            <li><a href="#">Men</a></li>
+                            <li><a href="#">Women</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item">
+                        <a href="#" class="d-flex justify-between">Sale <i class="fa fa-chevron-down"></i></a>
+                        <ul class="submenu">
+                            <li><a href="#">Sport Wear</a></li>
+                            <li><a href="#">Luxury</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item">
+                        <a href="#" class="d-flex justify-between">Product <i class="fa fa-chevron-down"></i></a>
+                        <ul class="submenu">
+                            <li><a href="#">Bag</a></li>
+                            <li><a href="#">Slipper</a></li>
+                            <li><a href="#">Watch</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </aside>
+
+            <!-- Main Shop Display Area -->
+            <main class="shop-main">
+                <!-- Shop Controls & Sorting Header -->
+                <div class="shop-header d-flex justify-between align-center mb-4">
+                    <div class="filter-tabs">
+                        <a href="#" class="tab-link active">All</a>
+                        <a href="#" class="tab-link">Men's</a>
+                        <a href="#" class="tab-link">Women's</a>
+                    </div>
+                    <div class="sort-selector">
+                        <select class="form-select">
+                            <option>Featured</option>
+                            <option>A to Z</option>
+                            <option>Item Price</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Products Grid Display Area -->
+                <div class="grid grid-3">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-img relative">
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400" alt="Oatmeal Shoes">
+                            <div class="product-overlay">
+                                <a href="#" class="btn btn-success"><i class="far fa-heart"></i></a>
+                                <a href="#" class="btn btn-success mt-2"><i class="far fa-eye"></i></a>
+                                <a href="#" class="btn btn-success mt-2"><i class="fas fa-cart-plus"></i></a>
+                            </div>
+                        </div>
+                        <div class="product-body">
+                            <a href="#" class="product-title font-weight-medium">Oatmeal Shoes</a>
+                            <p class="text-muted mt-1">M / L / XL</p>
+                            <div class="rating d-flex justify-between mt-2">
+                                <div class="stars text-warning">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="far fa-star"></i>
+                                </div>
+                                <span class="font-weight-bold text-dark">$250.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-img relative">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="Classic Watch">
+                            <div class="product-overlay">
+                                <a href="#" class="btn btn-success"><i class="far fa-heart"></i></a>
+                                <a href="#" class="btn btn-success mt-2"><i class="far fa-eye"></i></a>
+                                <a href="#" class="btn btn-success mt-2"><i class="fas fa-cart-plus"></i></a>
+                            </div>
+                        </div>
+                        <div class="product-body">
+                            <a href="#" class="product-title font-weight-medium">Classic Watch</a>
+                            <p class="text-muted mt-1">Standard Size</p>
+                            <div class="rating d-flex justify-between mt-2">
+                                <div class="stars text-warning">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i>
+                                </div>
+                                <span class="font-weight-bold text-dark">$420.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-img relative">
+                            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400" alt="Smart Glasses">
+                            <div class="product-overlay">
+                                <a href="#" class="btn btn-success"><i class="far fa-heart"></i></a>
+                                <a href="#" class="btn btn-success mt-2"><i class="far fa-eye"></i></a>
+                                <a href="#" class="btn btn-success mt-2"><i class="fas fa-cart-plus"></i></a>
+                            </div>
+                        </div>
+                        <div class="product-body">
+                            <a href="#" class="product-title font-weight-medium">Smart Glasses</a>
+                            <p class="text-muted mt-1">Unisex</p>
+                            <div class="rating d-flex justify-between mt-2">
+                                <div class="stars text-warning">
+                                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                </div>
+                                <span class="font-weight-bold text-dark">$180.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination Component Layout -->
+                <div class="pagination d-flex justify-center mt-5">
+                    <a href="#" class="page-link active">1</a>
+                    <a href="#" class="page-link">2</a>
+                    <a href="#" class="page-link">3</a>
+                </div>
+            </main>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container grid grid-3">
+            <div class="footer-col">
+                <h2 class="text-success border-bottom-green pb-3 font-weight-bold">Zay Shop</h2>
+                <ul class="footer-list mt-3">
+                    <li><i class="fa fa-map-marker-alt"></i> 123 Consectetur Ameth 10520</li>
+                    <li><i class="fa fa-phone"></i> <a href="tel:010-020-0340">010-020-0340</a></li>
+                    <li><i class="fa fa-envelope"></i> <a href="mailto:info@company.com">info@company.com</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="text-white border-bottom-green pb-3">Products</h4>
+                <ul class="footer-list mt-3">
+                    <li><a href="#">Luxury</a></li>
+                    <li><a href="#">Sport Wear</a></li>
+                    <li><a href="#">Men's Shoes</a></li>
+                    <li><a href="#">Women's Shoes</a></li>
+                    <li><a href="#">Popular Dress</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="text-white border-bottom-green pb-3">Further Info</h4>
+                <ul class="footer-list mt-3">
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./shop.html">Shop Locations</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="./contect.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container d-flex justify-between align-center flex-wrap">
+                <p class="text-muted">&copy; 2026 Zay Shop | Designed by TemplateMo Mockup</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

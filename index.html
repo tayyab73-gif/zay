@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zay Shop - eCommerce Frontend HTML Template</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="top-nav" id="top_nav">
+        <div class="container d-flex justify-between align-center">
+            <div class="contact-info">
+                <i class="fa fa-envelope text-white"></i> <a href="mailto:info@company.com">info@company.com</a>
+                <i class="fa fa-phone text-white ml-3"></i> <a href="tel:010-020-0340">010-020-0340</a>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f text-white"></i></a>
+                <a href="#"><i class="fab fa-instagram text-white"></i></a>
+                <a href="#"><i class="fab fa-twitter text-white"></i></a>
+                <a href="#"><i class="fab fa-linkedin text-white"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="main-header">
+        <div class="container d-flex justify-between align-center">
+            <a class="navbar-brand text-success" href="index.html">Zay</a>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fa fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#" class="active">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./shop.html">Shop</a>
+                <a href="./contect.html">Contact</a>
+            </nav>
+
+            <div class="header-icons d-flex">
+                <a href="#" class="icon-link"><i class="fa fa-fw fa-search text-dark"></i></a>
+                <a href="#" class="icon-link cart-icon">
+                    <i class="fa fa-fw fa-cart-arrow-down text-dark"></i>
+                    <span class="badge">7</span>
+                </a>
+                <a href="#" class="icon-link user-icon">
+                    <i class="fa fa-fw fa-user text-dark"></i>
+                    <span class="badge">+99</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-slider">
+        <div class="slider-wrapper" id="sliderWrapper">
+            <div class="slide bg-light">
+                <div class="container d-flex align-center flex-wrap">
+                    <div class="slide-text">
+                        <h1 class="text-success"><b>Zay</b> eCommerce</h1>
+                        <h3>Tiny and Perfect eCommerce Template</h3>
+                        <p>Zay Shop is an e-commerce HTML5 template cleanly written for your retail stores. You are allowed to download, customize, and use this layout for your commercial sites.</p>
+                    </div>
+                    <div class="slide-img">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=60" alt="Banner Product 1">
+                    </div>
+                </div>
+            </div>
+            <div class="slide bg-light">
+                <div class="container d-flex align-center flex-wrap">
+                    <div class="slide-text">
+                        <h1 class="text-dark">Pro Identident</h1>
+                        <h3>You are permitted to use this design</h3>
+                        <p>Feel free to utilize this layout for your online store operations. Please let your friends know about TemplateMo website. Thank you.</p>
+                    </div>
+                    <div class="slide-img">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=60" alt="Banner Product 2">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="slider-btn prev" id="prevSlide"><i class="fa fa-chevron-left"></i></button>
+        <button class="slider-btn next" id="nextSlide"><i class="fa fa-chevron-right"></i></button>
+    </section>
+
+    <section class="categories section-padding">
+        <div class="container text-center">
+            <h2 class="section-title">Categories of The Month</h2>
+            <p class="section-subtitle">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            
+            <div class="grid grid-3 mt-5">
+                <div class="category-card">
+                    <div class="img-wrap-round">
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400&auto=format&fit=crop&q=60" alt="Watches">
+                    </div>
+                    <h5 class="mt-3">Watches</h5>
+                    <button class="btn btn-success mt-2">Go Shop</button>
+                </div>
+                <div class="category-card">
+                    <div class="img-wrap-round">
+                        <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?w=400&auto=format&fit=crop&q=60" alt="Shoes">
+                    </div>
+                    <h5 class="mt-3">Shoes</h5>
+                    <button class="btn btn-success mt-2">Go Shop</button>
+                </div>
+                <div class="category-card">
+                    <div class="img-wrap-round">
+                        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&auto=format&fit=crop&q=60" alt="Accessories">
+                    </div>
+                    <h5 class="mt-3">Accessories</h5>
+                    <button class="btn btn-success mt-2">Go Shop</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-products section-padding bg-light">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Featured Product</h2>
+                <p class="section-subtitle">Reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.</p>
+            </div>
+
+            <div class="grid grid-3 mt-5">
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=60" alt="Gym Weight">
+                    </div>
+                    <div class="product-body">
+                        <div class="rating d-flex justify-between">
+                            <div class="stars text-warning">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i>
+                            </div>
+                            <span class="text-muted">$240.00</span>
+                        </div>
+                        <a href="#" class="product-title mt-2">Gym Weight</a>
+                        <p class="product-desc mt-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt in culpa qui officia deserunt.</p>
+                        <p class="text-muted mt-2 text-sm">Reviews (24)</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500&auto=format&fit=crop&q=60" alt="Cloud Camera">
+                    </div>
+                    <div class="product-body">
+                        <div class="rating d-flex justify-between">
+                            <div class="stars text-warning">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="far fa-star"></i>
+                            </div>
+                            <span class="text-muted">$480.00</span>
+                        </div>
+                        <a href="#" class="product-title mt-2">Cloud Camera</a>
+                        <p class="product-desc mt-2">Aenean tempor convallis ligula, vulputate sollicitudin justo egestas interdum. Quisque elementum.</p>
+                        <p class="text-muted mt-2 text-sm">Reviews (48)</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1560343090-f0409e92791a?w=500&auto=format&fit=crop&q=60" alt="Summer Shoes">
+                    </div>
+                    <div class="product-body">
+                        <div class="rating d-flex justify-between">
+                            <div class="stars text-warning">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                            </div>
+                            <span class="text-muted">$360.00</span>
+                        </div>
+                        <a href="#" class="product-title mt-2">Summer Shoes</a>
+                        <p class="product-desc mt-2">Curabitur tempor convallis ligula, vulputate sollicitudin justo egestas. Pellentesque varius.</p>
+                        <p class="text-muted mt-2 text-sm">Reviews (74)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container grid grid-3">
+            <div class="footer-col">
+                <h2 class="text-success border-bottom-green pb-3 font-weight-bold">Zay Shop</h2>
+                <ul class="footer-list mt-3">
+                    <li><i class="fa fa-map-marker-alt"></i> 123 Consectetur Ameth 10520</li>
+                    <li><i class="fa fa-phone"></i> <a href="tel:010-020-0340">010-020-0340</a></li>
+                    <li><i class="fa fa-envelope"></i> <a href="mailto:info@company.com">info@company.com</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="text-white border-bottom-green pb-3">Products</h4>
+                <ul class="footer-list mt-3">
+                    <li><a href="#">Luxury</a></li>
+                    <li><a href="#">Sport Wear</a></li>
+                    <li><a href="#">Men's Shoes</a></li>
+                    <li><a href="#">Women's Shoes</a></li>
+                    <li><a href="#">Popular Dress</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="text-white border-bottom-green pb-3">Further Info</h4>
+                <ul class="footer-list mt-3">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="#">Shop Locations</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container d-flex justify-between align-center flex-wrap">
+                <p class="text-muted">&copy; 2026 Zay Shop | Designed by TemplateMo Mockup</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

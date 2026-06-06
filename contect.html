@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Zay Shop</title>
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght=100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Utility Bar -->
+    <nav class="top-nav">
+        <div class="container d-flex justify-between align-center">
+            <div class="contact-info">
+                <i class="fa fa-envelope text-white"></i> <a href="mailto:info@company.com">info@company.com</a>
+                <i class="fa fa-phone text-white ml-3"></i> <a href="tel:010-020-0340">010-020-0340</a>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f text-white"></i></a>
+                <a href="#"><i class="fab fa-instagram text-white"></i></a>
+                <a href="#"><i class="fab fa-twitter text-white"></i></a>
+                <a href="#"><i class="fab fa-linkedin text-white"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Navigation Bar -->
+    <header class="main-header">
+        <div class="container d-flex justify-between align-center">
+            <a class="navbar-brand text-success" href="index.html">Zay</a>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fa fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="shop.html">Shop</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+
+            <div class="header-icons d-flex">
+                <a href="#" class="icon-link"><i class="fa fa-fw fa-search text-dark"></i></a>
+                <a href="#" class="icon-link cart-icon">
+                    <i class="fa fa-fw fa-cart-arrow-down text-dark"></i>
+                    <span class="badge">7</span>
+                </a>
+                <a href="#" class="icon-link user-icon">
+                    <i class="fa fa-fw fa-user text-dark"></i>
+                    <span class="badge">+99</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Header Header Text -->
+    <section class="bg-light section-padding text-center">
+        <div class="container">
+            <h1 class="section-title text-success font-weight-bold">Contact Us</h1>
+            <p class="section-subtitle">Proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet.</p>
+        </div>
+    </section>
+
+    <!-- Map Canvas Integration Layout -->
+    <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13606.33527263539!2d74.34188165!3d31.508104449999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919045a28235431%3A0x43db99983111005a!2sGulberg%20III%2C%20Lahore%2C%20Punjab!5e0!3m2!1sen!2spk!4v1717160000000!5m2!1sen!2spk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <!-- Contact Input Form Area -->
+    <section class="contact-section section-padding">
+        <div class="container">
+            <form id="contactForm" class="contact-form">
+                <div class="form-row d-flex gap-30 mb-4">
+                    <div class="form-group flex-1">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group flex-1">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" class="form-control" placeholder="Your Email" required>
+                    </div>
+                </div>
+                
+                <div class="form-group mb-4">
+                    <label for="subject" class="form-label">Subject</label>
+                    <input type="text" id="subject" class="form-control" placeholder="Subject" required>
+                </div>
+
+                <div class="form-group mb-4">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea id="message" class="form-control" rows="8" placeholder="Your Message" required></textarea>
+                </div>
+
+                <div class="text-right">
+                    <button type="submit" class="btn btn-success px-4 py-2">Let's Talk</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container grid grid-3">
+            <div class="footer-col">
+                <h2 class="text-success border-bottom-green pb-3 font-weight-bold">Zay Shop</h2>
+                <ul class="footer-list mt-3">
+                    <li><i class="fa fa-map-marker-alt"></i> 123 Consectetur Ameth 10520</li>
+                    <li><i class="fa fa-phone"></i> <a href="tel:010-020-0340">010-020-0340</a></li>
+                    <li><i class="fa fa-envelope"></i> <a href="mailto:info@company.com">info@company.com</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="text-white border-bottom-green pb-3">Products</h4>
+                <ul class="footer-list mt-3">
+                    <li><a href="#">Luxury</a></li>
+                    <li><a href="#">Sport Wear</a></li>
+                    <li><a href="#">Men's Shoes</a></li>
+                    <li><a href="#">Women's Shoes</a></li>
+                    <li><a href="#">Popular Dress</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="text-white border-bottom-green pb-3">Further Info</h4>
+                <ul class="footer-list mt-3">
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./shop.html">Shop Locations</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="./contect.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container d-flex justify-between align-center flex-wrap">
+                <p class="text-muted">&copy; 2026 Zay Shop | Designed by TemplateMo Mockup</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
